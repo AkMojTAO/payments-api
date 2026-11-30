@@ -1,0 +1,9 @@
+name: Deploy
+on:
+  push:
+    branches: [main]
+jobs:
+  deploy:
+    uses: AkMojTAO/payments-api/.github/workflows/deploy-template.yml@main
+    with:
+      env_secrets: payments-api-env-file

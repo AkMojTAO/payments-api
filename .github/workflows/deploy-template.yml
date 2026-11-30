@@ -1,0 +1,14 @@
+# The shared deploy template (sandbox stand-in for Mimojo's gh-shared-templates): the job waits at prod.
+name: Deploy template
+on:
+  workflow_call:
+    inputs:
+      env_secrets:
+        type: string
+        required: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: prod
+    steps:
+      - run: echo "Deploying ${{ github.repository }} at ${{ github.sha }} with ${{ inputs.env_secrets }}. Sandbox only, nothing is deployed."
