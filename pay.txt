@@ -1,1 +1,2 @@
 RSB-2: retry failed payments (1795696628036928400)
+fees line on the statement

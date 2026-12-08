@@ -1,0 +1,2 @@
+Receipts: send the payment receipt by email once the charge settles.
+Retries: a failed receipt email is retried three times, a minute apart.
