@@ -1,0 +1,1 @@
+Payout fees round half up to the cent.
